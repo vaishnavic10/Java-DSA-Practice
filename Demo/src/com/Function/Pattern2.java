@@ -1,8 +1,6 @@
 package com.Function;
-
 public class Pattern2 {
     public static void main(String[] args) {
-       
     }
     static void printPattern2(int n) {
         for (int i=1; i<=5; i++) {
