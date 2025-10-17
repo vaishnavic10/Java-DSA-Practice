@@ -2,7 +2,6 @@ package com.dsa;
 import java.util.LinkedList;
 
 public class Classroom {
-	
 		public static void main(String args[]) {
 			//create-we can create only objects in linked list, we can't use int, boolean insted we can use integer, Float, Character
 		LinkedList<Integer> ll = new LinkedList<>();

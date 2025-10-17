@@ -1,7 +1,5 @@
 package com.dsa;
-
 import java.util.Scanner;
-
 public class Countlowercasevowels {
 	public static void main (String[]args) {
 		Scanner scanner = new Scanner(System.in);

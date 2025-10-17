@@ -1,5 +1,4 @@
 package com.Function;
-
 public class Function3 {
 	public static void main(String[] args) {
 		String message= greet();
@@ -10,6 +9,4 @@ public class Function3 {
 		return greeting;
 		
 	}
-	
-
 }

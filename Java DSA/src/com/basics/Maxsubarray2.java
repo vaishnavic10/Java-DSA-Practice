@@ -8,7 +8,6 @@ public class Maxsubarray2 {
 		int Maxsum = Integer.MIN_VALUE;
 		int prefix[]= new int [numbers.length];
 		
-		
 		prefix[0]=numbers[0];
 		//calculate prefix array
 		for (int i=1; i<prefix.length; i++) {

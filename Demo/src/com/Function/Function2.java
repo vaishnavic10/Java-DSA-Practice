@@ -1,7 +1,5 @@
 package com.Function;
-
 import java.util.Scanner;
-
 public class Function2 {
 	public static void main(String[] args) {
 	int ans =sum2();
@@ -18,11 +16,6 @@ public class Function2 {
     int num2=in.nextInt();
     
     int num =num1+num2;
-    return num;
-    
-    
-        
-    
-    		
+    return num;	
      }
 }

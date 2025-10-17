@@ -1,7 +1,5 @@
 package com.dsa;
-
 public class DoubleLL {
-
 		public class Node {
 			int data;
 			Node next;

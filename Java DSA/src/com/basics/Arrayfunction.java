@@ -19,9 +19,5 @@ public class Arrayfunction {
 		}
 		System.out.println();
 		
-		
-		
-		
-		
 	}
 }

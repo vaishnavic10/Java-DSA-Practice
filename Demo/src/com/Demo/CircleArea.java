@@ -10,6 +10,4 @@ public class CircleArea {
 		
 		System.out.print(;)
 	}
-	
-
 }

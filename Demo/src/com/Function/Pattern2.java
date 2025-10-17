@@ -1,4 +1,4 @@
-package com.Pattern;
+package com.Function;
 
 public class Pattern2 {
     public static void main(String[] args) {

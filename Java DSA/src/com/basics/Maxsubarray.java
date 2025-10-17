@@ -5,8 +5,7 @@ public class Maxsubarray {
 	public static void Maxsubarraysum(int numbers[]) {
 		int currsum = 0;
 		int Maxsum = Integer.MIN_VALUE;
-		
-		
+
 		for (int i=0; i<numbers.length; i++) {   //loop1
 			int start=i;
 			
@@ -23,7 +22,7 @@ public class Maxsubarray {
 				}
 			}
 		}
-					System.out.println("Maxsum = " + Maxsum);	
+		 System.out.println("Maxsum = " + Maxsum);	
 		
 	}
 	public static void main(String args[]) {

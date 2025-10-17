@@ -1,7 +1,4 @@
 package com.dsa;
-
-
-
 public class mergesortll {
 	public Node mergesort(Node head) { //mergesort is recursive function so we will pass the 
 //parameter (Node head)

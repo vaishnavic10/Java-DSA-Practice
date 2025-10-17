@@ -9,14 +9,12 @@ interface vehicle {
 	void applyBreak();
 }
 
-
 class Bicycle implements vehicle{
 
-	
 	@Override
 	public void gearChange(int a) {
 		
-		System.out.println("gear change : "+gear+a);
+	System.out.println("gear change : "+gear+a);
 	}
 
 	@Override
@@ -53,13 +51,10 @@ class car implements vehicle{
 	}
 	
 }
-
 public class Interface_Assinment4 {
 	public static void main(String[] args) {
-		
 		car c=new car();
 		c.speedUp(20);
-		
 	}
 
 }

@@ -5,11 +5,8 @@ import java.util.Scanner;
 abstract class Shape{
 	int num1;
 	int num2;
-	
-	
 	abstract void compute_Area();
 }
-
 class rectangle extends Shape{
      
 	@Override
